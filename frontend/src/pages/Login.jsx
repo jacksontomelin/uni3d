@@ -49,7 +49,7 @@ export default function Login() {
               </p>
             </div>
           </div>
-          <p className="text-center text-vsdim text-[11px] mt-6">UniController · Jackson Tomelin · {new Date().getFullYear()}</p>
+          <p className="text-center text-vsdim text-[11px] mt-6">Unificado Sistemas · Jackson Tomelin · {new Date().getFullYear()}</p>
         </div>
       </div>
     </div>

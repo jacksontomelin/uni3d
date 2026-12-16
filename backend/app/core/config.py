@@ -14,7 +14,8 @@ class Settings(BaseSettings):
     MINIO_BUCKET: str = "uni3d-files"
     MINIO_SECURE: bool = False
 
-    ALLOWED_ORIGINS: str = "https://uni3d.unicontroller.com.br"
+    # o endereço antigo (unicontroller) continua aceito enquanto o domínio novo não estiver no ar
+    ALLOWED_ORIGINS: str = "https://uni3d.unificadosistemas.com.br,https://uni3d.unicontroller.com.br"
 
     model_config = {"env_file": ".env"}
 

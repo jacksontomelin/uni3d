@@ -1,6 +1,6 @@
 # Uni3D — SaaS de Impressão 3D
 
-**UniController** · Plataforma completa para gerenciar, visualizar, editar e fatiar modelos 3D direto no navegador.
+**Unificado Sistemas** · Plataforma completa para gerenciar, visualizar, editar e fatiar modelos 3D direto no navegador.
 
 ## Stack
 
@@ -45,4 +45,4 @@ Acesse: `http://localhost`
 ## Licenças
 
 - Kiri:Moto: MIT (Grid.Space)
-- Este projeto: proprietário UniController
+- Este projeto: proprietário Unificado Sistemas
